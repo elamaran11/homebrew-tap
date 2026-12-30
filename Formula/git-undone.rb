@@ -3,8 +3,8 @@ class GitUndone < Formula
 
   desc "List the lines a Git branch added and later took back out"
   homepage "https://github.com/elamaran11/git-undone"
-  url "https://github.com/elamaran11/git-undone/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "ba873685ad1657e2c9dde0e17f83e3980246e87ba891f358aacaba54d91246fa"
+  url "https://github.com/elamaran11/git-undone/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "2c7254b24b74649129657e54462956bef42f3ff88bd3f19dcefe985efd695c5c"
   license "MIT"
 
   depends_on "python@3.15"
